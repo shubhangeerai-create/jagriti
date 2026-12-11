@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-paper text-ink font-body antialiased; }
+  h1, h2, h3 { @apply font-display text-forest; letter-spacing: 0; }
+  :focus-visible { outline: 3px solid #F4B942; outline-offset: 2px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { animation: none !important; transition: none !important; } }
+}
+@layer utilities {
+  .anim-float { animation: floaty 5s ease-in-out infinite; }
+  .anim-sway { transform-box: fill-box; transform-origin: 50% 100%; animation: sway 4s ease-in-out infinite; }
+  .anim-drift { animation: drift 14s ease-in-out infinite alternate; }
+  .anim-drift-slow { animation: drift 22s ease-in-out infinite alternate-reverse; }
+  .anim-spin { animation: spin-slow 60s linear infinite; }
+  .anim-fly { animation: fly 16s ease-in-out infinite alternate; }
+}
+@layer components {
+  .hero-bg {
+    background:
+      radial-gradient(48rem 24rem at 88% -5%, rgba(244,185,66,.22), transparent 60%),
+      radial-gradient(36rem 22rem at -5% 105%, rgba(16,185,129,.30), transparent 60%),
+      #14532D;
+  }
+  .dots { background-image: radial-gradient(rgba(255,255,255,.10) 1.2px, transparent 1.2px); background-size: 22px 22px; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 font-semibold transition-colors; }
+  .btn-primary { @apply btn bg-forest text-white hover:bg-emerald; }
+  .btn-gold { @apply btn bg-gold text-forest hover:brightness-95; }
+  .btn-ghost { @apply btn border-2 border-forest/30 text-forest hover:bg-forest/5; }
+  .container-x { @apply mx-auto w-full max-w-6xl px-4 sm:px-6; }
+}
+
+@keyframes floaty { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+@keyframes sway { 0%, 100% { transform: rotate(-4deg); } 50% { transform: rotate(4deg); } }
+@keyframes drift { from { transform: translateX(-28px); } to { transform: translateX(28px); } }
+@keyframes spin-slow { to { transform: rotate(360deg); } }
+@keyframes fly { from { transform: translate(40px, 8px); } to { transform: translate(-90px, -18px); } }
