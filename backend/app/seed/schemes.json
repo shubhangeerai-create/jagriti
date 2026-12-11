@@ -1,0 +1,556 @@
+[
+ {
+  "id": "pm-kisan",
+  "category": "agriculture",
+  "name": {
+   "en": "PM-KISAN Samman Nidhi",
+   "hi": "पीएम-किसान सम्मान निधि"
+  },
+  "desc": {
+   "en": "Income support paid directly to eligible farmer families in three instalments each year.",
+   "hi": "पात्र किसान परिवारों को हर साल तीन किस्तों में सीधे बैंक खाते में आर्थिक सहायता।"
+  },
+  "eligibility": {
+   "en": "Farmer families with cultivable land, subject to exclusion rules.",
+   "hi": "खेती योग्य ज़मीन वाले किसान परिवार, कुछ श्रेणियों को छोड़कर।"
+  },
+  "benefits": {
+   "en": "Rs 6,000 per year, in 3 instalments.",
+   "hi": "हर साल 6,000 रुपये, 3 किस्तों में।"
+  },
+  "dept": {
+   "en": "Ministry of Agriculture & Farmers Welfare",
+   "hi": "कृषि एवं किसान कल्याण मंत्रालय"
+  },
+  "url": "https://pmkisan.gov.in",
+  "lastVerified": null,
+  "groups": [
+   "farmer"
+  ],
+  "rules": {
+   "categories": [
+    "farmer"
+   ]
+  },
+  "objectives": "To give basic income support to farmer families so they can meet farming and household needs.",
+  "docs": [
+   "Aadhaar card",
+   "Bank account details",
+   "Land ownership records",
+   "Mobile number"
+  ],
+  "steps": [
+   "Open the official PM-KISAN portal.",
+   "Use the farmer registration option and enter your details.",
+   "Submit land and bank details for verification.",
+   "Track your status on the portal."
+  ]
+ },
+ {
+  "id": "pm-jay",
+  "category": "healthcare",
+  "name": {
+   "en": "Ayushman Bharat PM-JAY",
+   "hi": "आयुष्मान भारत पीएम-जय"
+  },
+  "desc": {
+   "en": "Health insurance for hospital treatment for eligible poor and vulnerable families.",
+   "hi": "पात्र गरीब और कमज़ोर परिवारों के लिए अस्पताल में इलाज का स्वास्थ्य बीमा।"
+  },
+  "eligibility": {
+   "en": "Families listed through SECC data and other criteria set by the scheme.",
+   "hi": "योजना के मानदंड और SECC सूची में शामिल परिवार।"
+  },
+  "benefits": {
+   "en": "Cashless cover up to Rs 5 lakh per family per year.",
+   "hi": "प्रति परिवार हर साल 5 लाख रुपये तक कैशलेस इलाज।"
+  },
+  "dept": {
+   "en": "National Health Authority",
+   "hi": "राष्ट्रीय स्वास्थ्य प्राधिकरण"
+  },
+  "url": "https://pmjay.gov.in",
+  "lastVerified": null,
+  "groups": [
+   "family"
+  ],
+  "rules": {
+   "maxBand": 1
+  },
+  "objectives": "To give poor and vulnerable families financial protection against hospital costs.",
+  "docs": [
+   "Aadhaar or other ID proof",
+   "Ration card or family proof",
+   "Mobile number"
+  ],
+  "steps": [
+   "Check on the official portal whether your family is listed.",
+   "Visit an empanelled hospital or Ayushman Mitra with your ID.",
+   "Get your Ayushman card made.",
+   "Use the card for cashless treatment."
+  ]
+ },
+ {
+  "id": "pmay-g",
+  "category": "housing",
+  "name": {
+   "en": "PM Awas Yojana – Gramin",
+   "hi": "प्रधानमंत्री आवास योजना – ग्रामीण"
+  },
+  "desc": {
+   "en": "Help to build a pucca house for rural families without proper housing.",
+   "hi": "बिना पक्के मकान वाले ग्रामीण परिवारों को पक्का घर बनाने में सहायता।"
+  },
+  "eligibility": {
+   "en": "Rural households without a pucca house, selected using official lists.",
+   "hi": "बिना पक्के मकान वाले ग्रामीण परिवार, सरकारी सूची के आधार पर चयन।"
+  },
+  "benefits": {
+   "en": "Financial assistance for house construction.",
+   "hi": "मकान बनाने के लिए आर्थिक सहायता।"
+  },
+  "dept": {
+   "en": "Ministry of Rural Development",
+   "hi": "ग्रामीण विकास मंत्रालय"
+  },
+  "url": "https://pmayg.nic.in",
+  "lastVerified": null,
+  "groups": [
+   "family"
+  ],
+  "rules": {
+   "maxBand": 1
+  },
+  "objectives": "To help rural families without proper housing to build a pucca house.",
+  "docs": [
+   "Aadhaar card",
+   "Bank account details",
+   "Details of current housing",
+   "Job card, if available"
+  ],
+  "steps": [
+   "Check whether your name is on the official beneficiary list.",
+   "Contact your Gram Panchayat or block office.",
+   "Submit the documents asked for.",
+   "Follow the official portal for approval and payments."
+  ]
+ },
+ {
+  "id": "ssy",
+  "category": "women",
+  "name": {
+   "en": "Sukanya Samriddhi Yojana",
+   "hi": "सुकन्या समृद्धि योजना"
+  },
+  "desc": {
+   "en": "A savings account with government-set interest to save for a girl child's education and marriage.",
+   "hi": "बेटी की पढ़ाई और शादी के लिए सरकार द्वारा तय ब्याज वाला बचत खाता।"
+  },
+  "eligibility": {
+   "en": "Parents or guardians of a girl child below the age limit set by the scheme.",
+   "hi": "योजना की तय आयु-सीमा से कम उम्र की बेटी के माता-पिता या अभिभावक।"
+  },
+  "benefits": {
+   "en": "Tax-benefit savings with government-notified interest.",
+   "hi": "सरकार द्वारा घोषित ब्याज के साथ कर-लाभ वाली बचत।"
+  },
+  "dept": {
+   "en": "Ministry of Finance (via Post Office / banks)",
+   "hi": "वित्त मंत्रालय (डाकघर / बैंक के माध्यम से)"
+  },
+  "url": "https://www.indiapost.gov.in",
+  "lastVerified": null,
+  "groups": [
+   "woman",
+   "family"
+  ],
+  "rules": {},
+  "objectives": "To encourage families to save regularly for a girl child's education and marriage expenses.",
+  "docs": [
+   "Girl child's birth certificate",
+   "Parent or guardian ID proof",
+   "Address proof",
+   "Opening deposit"
+  ],
+  "steps": [
+   "Visit a post office or authorised bank.",
+   "Fill the account opening form.",
+   "Submit documents and the opening deposit.",
+   "Keep the passbook safe and deposit regularly."
+  ]
+ },
+ {
+  "id": "pm-mudra",
+  "category": "finance",
+  "name": {
+   "en": "PM Mudra Yojana",
+   "hi": "प्रधानमंत्री मुद्रा योजना"
+  },
+  "desc": {
+   "en": "Collateral-free loans for small businesses, shops and self-employed people.",
+   "hi": "छोटे कारोबार, दुकान और स्वरोज़गार के लिए बिना गारंटी का ऋण।"
+  },
+  "eligibility": {
+   "en": "Small non-farm business owners and entrepreneurs.",
+   "hi": "छोटे गैर-कृषि कारोबारी और उद्यमी।"
+  },
+  "benefits": {
+   "en": "Loans in Shishu, Kishor and Tarun categories.",
+   "hi": "शिशु, किशोर और तरुण श्रेणियों में ऋण।"
+  },
+  "dept": {
+   "en": "Ministry of Finance",
+   "hi": "वित्त मंत्रालय"
+  },
+  "url": "https://www.mudra.org.in",
+  "lastVerified": null,
+  "groups": [
+   "entrepreneur"
+  ],
+  "rules": {
+   "occupations": [
+    "selfemployed",
+    "artisan"
+   ],
+   "minAge": 18
+  },
+  "objectives": "To give small businesses easy access to credit without collateral.",
+  "docs": [
+   "ID and address proof",
+   "Business details or plan",
+   "Bank statements, if asked",
+   "Photographs"
+  ],
+  "steps": [
+   "Decide how much loan you need.",
+   "Visit a bank, MFI or the official Mudra portal.",
+   "Submit the application with documents.",
+   "Bank reviews and decides on the loan."
+  ]
+ },
+ {
+  "id": "pm-vishwakarma",
+  "category": "employment",
+  "name": {
+   "en": "PM Vishwakarma",
+   "hi": "पीएम विश्वकर्मा"
+  },
+  "desc": {
+   "en": "Skill training, toolkit support and easy credit for traditional artisans and craftspeople.",
+   "hi": "पारंपरिक कारीगरों और शिल्पकारों के लिए प्रशिक्षण, औज़ार सहायता और आसान ऋण।"
+  },
+  "eligibility": {
+   "en": "Artisans working with hands and tools in the trades listed by the scheme.",
+   "hi": "योजना में सूचीबद्ध कामों में हाथ और औज़ार से काम करने वाले कारीगर।"
+  },
+  "benefits": {
+   "en": "Training, toolkit incentive and credit support.",
+   "hi": "प्रशिक्षण, औज़ार प्रोत्साहन और ऋण सहायता।"
+  },
+  "dept": {
+   "en": "Ministry of MSME",
+   "hi": "सूक्ष्म, लघु एवं मध्यम उद्यम मंत्रालय"
+  },
+  "url": "https://pmvishwakarma.gov.in",
+  "lastVerified": null,
+  "groups": [
+   "worker",
+   "entrepreneur"
+  ],
+  "rules": {
+   "occupations": [
+    "artisan"
+   ],
+   "minAge": 18
+  },
+  "objectives": "To support traditional artisans and craftspeople with skills, tools and credit.",
+  "docs": [
+   "Aadhaar card",
+   "Mobile number linked to Aadhaar",
+   "Bank account details",
+   "Details of your trade"
+  ],
+  "steps": [
+   "Register on the official portal or at a Common Service Centre.",
+   "Complete verification.",
+   "Take the training offered.",
+   "Apply for toolkit and credit support."
+  ]
+ },
+ {
+  "id": "pmfby",
+  "category": "agriculture",
+  "name": {
+   "en": "PM Fasal Bima Yojana",
+   "hi": "प्रधानमंत्री फसल बीमा योजना"
+  },
+  "desc": {
+   "en": "Crop insurance that protects farmers from losses caused by natural events, pests and disease.",
+   "hi": "प्राकृतिक आपदा, कीट और रोग से फसल को हुए नुकसान में किसानों को बीमा सुरक्षा।"
+  },
+  "eligibility": {
+   "en": "Farmers growing notified crops in notified areas.",
+   "hi": "अधिसूचित क्षेत्रों में अधिसूचित फसल उगाने वाले किसान।"
+  },
+  "benefits": {
+   "en": "Insurance cover and claim support for crop loss.",
+   "hi": "फसल नुकसान पर बीमा सुरक्षा और दावे की सहायता।"
+  },
+  "dept": {
+   "en": "Ministry of Agriculture & Farmers Welfare",
+   "hi": "कृषि एवं किसान कल्याण मंत्रालय"
+  },
+  "url": "https://pmfby.gov.in",
+  "lastVerified": null,
+  "groups": [
+   "farmer"
+  ],
+  "rules": {
+   "categories": [
+    "farmer"
+   ]
+  },
+  "objectives": "To protect farmers' income by insuring crops against loss.",
+  "docs": [
+   "Land records or tenancy proof",
+   "Bank account details",
+   "Aadhaar card",
+   "Sowing details"
+  ],
+  "steps": [
+   "Check the notified crops and last date in your area.",
+   "Apply through your bank, a Common Service Centre or the official portal.",
+   "Pay the farmer share of the premium.",
+   "Report crop loss within the time allowed."
+  ]
+ },
+ {
+  "id": "pmuy",
+  "category": "women",
+  "name": {
+   "en": "PM Ujjwala Yojana",
+   "hi": "प्रधानमंत्री उज्ज्वला योजना"
+  },
+  "desc": {
+   "en": "Free LPG gas connection for women from poor households, to replace smoky cooking fuel.",
+   "hi": "गरीब परिवारों की महिलाओं को धुएँ वाले ईंधन की जगह मुफ़्त एलपीजी गैस कनेक्शन।"
+  },
+  "eligibility": {
+   "en": "Adult women from eligible poor households without an LPG connection.",
+   "hi": "एलपीजी कनेक्शन के बिना पात्र गरीब परिवारों की वयस्क महिलाएँ।"
+  },
+  "benefits": {
+   "en": "LPG connection support for the household.",
+   "hi": "परिवार के लिए एलपीजी कनेक्शन में सहायता।"
+  },
+  "dept": {
+   "en": "Ministry of Petroleum & Natural Gas",
+   "hi": "पेट्रोलियम एवं प्राकृतिक गैस मंत्रालय"
+  },
+  "url": "https://www.pmuy.gov.in",
+  "lastVerified": null,
+  "groups": [
+   "woman",
+   "family"
+  ],
+  "rules": {
+   "gender": "female",
+   "maxBand": 1,
+   "minAge": 18
+  },
+  "objectives": "To give clean cooking fuel to poor households and protect women's health.",
+  "docs": [
+   "Aadhaar card",
+   "Ration card or proof of eligibility",
+   "Bank account details",
+   "Passport-size photo"
+  ],
+  "steps": [
+   "Visit a nearby LPG distributor.",
+   "Fill the application form.",
+   "Submit documents for verification.",
+   "Collect the connection after approval."
+  ]
+ },
+ {
+  "id": "nsp",
+  "category": "education",
+  "name": {
+   "en": "National Scholarship Portal",
+   "hi": "राष्ट्रीय छात्रवृत्ति पोर्टल"
+  },
+  "desc": {
+   "en": "One portal to apply for many central and state scholarships for school and college students.",
+   "hi": "स्कूल और कॉलेज के विद्यार्थियों के लिए कई केंद्र और राज्य छात्रवृत्तियों का एक पोर्टल।"
+  },
+  "eligibility": {
+   "en": "Students who meet the rules of each scholarship (marks, income, category).",
+   "hi": "हर छात्रवृत्ति के नियम (अंक, आय, वर्ग) पूरे करने वाले विद्यार्थी।"
+  },
+  "benefits": {
+   "en": "Scholarship money paid to the student's bank account.",
+   "hi": "छात्रवृत्ति की राशि विद्यार्थी के बैंक खाते में।"
+  },
+  "dept": {
+   "en": "Ministry of Education and other departments",
+   "hi": "शिक्षा मंत्रालय एवं अन्य विभाग"
+  },
+  "url": "https://scholarships.gov.in",
+  "lastVerified": null,
+  "groups": [
+   "student"
+  ],
+  "rules": {
+   "categories": [
+    "student"
+   ],
+   "maxBand": 2
+  },
+  "objectives": "To make it easier for students to find and apply for scholarships in one place.",
+  "docs": [
+   "Aadhaar card",
+   "Previous year marksheet",
+   "Income certificate, if needed",
+   "Bank account details",
+   "Institute details"
+  ],
+  "steps": [
+   "Register on the official portal.",
+   "Search for scholarships you may be eligible for.",
+   "Fill the form and upload documents.",
+   "Your institute verifies the application."
+  ]
+ },
+ {
+  "id": "mgnrega",
+  "category": "employment",
+  "name": {
+   "en": "MGNREGA",
+   "hi": "मनरेगा"
+  },
+  "desc": {
+   "en": "Guaranteed paid work for rural households whose adult members are ready to do unskilled manual work.",
+   "hi": "ग्रामीण परिवारों के वयस्क सदस्यों को, जो अकुशल शारीरिक काम करना चाहें, मज़दूरी वाले काम की गारंटी।"
+  },
+  "eligibility": {
+   "en": "Adult members of rural households who ask for work.",
+   "hi": "काम माँगने वाले ग्रामीण परिवारों के वयस्क सदस्य।"
+  },
+  "benefits": {
+   "en": "Paid work days each year at the notified wage.",
+   "hi": "हर साल तय मज़दूरी पर काम के दिन।"
+  },
+  "dept": {
+   "en": "Ministry of Rural Development",
+   "hi": "ग्रामीण विकास मंत्रालय"
+  },
+  "url": "https://nrega.nic.in",
+  "lastVerified": null,
+  "groups": [
+   "worker"
+  ],
+  "rules": {
+   "minAge": 18
+  },
+  "objectives": "To give rural households at least some guaranteed paid work every year.",
+  "docs": [
+   "Job card",
+   "ID proof",
+   "Bank or post office account",
+   "Photograph"
+  ],
+  "steps": [
+   "Apply to your Gram Panchayat for a job card.",
+   "Ask for work in writing or orally.",
+   "Get work allotted near your village.",
+   "Wages are paid to your account."
+  ]
+ },
+ {
+  "id": "pmjdy",
+  "category": "finance",
+  "name": {
+   "en": "PM Jan Dhan Yojana",
+   "hi": "प्रधानमंत्री जन धन योजना"
+  },
+  "desc": {
+   "en": "Basic bank account for people who do not have one, with a RuPay debit card and insurance features.",
+   "hi": "जिनका बैंक खाता नहीं है उनके लिए बुनियादी खाता, रुपे डेबिट कार्ड और बीमा सुविधा के साथ।"
+  },
+  "eligibility": {
+   "en": "Any Indian citizen without a bank account.",
+   "hi": "बिना बैंक खाते वाला कोई भी भारतीय नागरिक।"
+  },
+  "benefits": {
+   "en": "Bank account, RuPay card and access to direct benefit transfers.",
+   "hi": "बैंक खाता, रुपे कार्ड और सीधे लाभ हस्तांतरण की सुविधा।"
+  },
+  "dept": {
+   "en": "Ministry of Finance",
+   "hi": "वित्त मंत्रालय"
+  },
+  "url": "https://pmjdy.gov.in",
+  "lastVerified": null,
+  "groups": [
+   "family"
+  ],
+  "rules": {},
+  "objectives": "To bring every household into the banking system.",
+  "docs": [
+   "Aadhaar or another valid ID",
+   "Passport-size photo",
+   "Address proof"
+  ],
+  "steps": [
+   "Visit any bank branch or Bank Mitra.",
+   "Fill the account opening form.",
+   "Submit KYC documents.",
+   "Collect your passbook and RuPay card."
+  ]
+ },
+ {
+  "id": "nfsa",
+  "category": "welfare",
+  "name": {
+   "en": "National Food Security Act (Ration Card)",
+   "hi": "राष्ट्रीय खाद्य सुरक्षा अधिनियम (राशन कार्ड)"
+  },
+  "desc": {
+   "en": "Subsidised foodgrain for eligible households through ration shops.",
+   "hi": "पात्र परिवारों को राशन दुकान से रियायती अनाज।"
+  },
+  "eligibility": {
+   "en": "Households identified as eligible by the State government.",
+   "hi": "राज्य सरकार द्वारा पात्र पहचाने गए परिवार।"
+  },
+  "benefits": {
+   "en": "Subsidised or free foodgrain every month.",
+   "hi": "हर महीने रियायती या मुफ़्त अनाज।"
+  },
+  "dept": {
+   "en": "Dept. of Food & Public Distribution (with State food departments)",
+   "hi": "खाद्य एवं सार्वजनिक वितरण विभाग (राज्य खाद्य विभागों के साथ)"
+  },
+  "url": "https://nfsa.gov.in",
+  "lastVerified": null,
+  "groups": [
+   "family"
+  ],
+  "rules": {
+   "maxBand": 1
+  },
+  "objectives": "To make sure eligible households can get food grain at low or no cost.",
+  "docs": [
+   "Aadhaar of family members",
+   "Address proof",
+   "Family details",
+   "Photographs"
+  ],
+  "steps": [
+   "Contact your State food and civil supplies department or local ration office.",
+   "Submit the application for a ration card.",
+   "Wait for verification.",
+   "Collect grain from your ration shop."
+  ]
+ }
+]
